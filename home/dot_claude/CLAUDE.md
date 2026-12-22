@@ -6,6 +6,3 @@
 - Do only what I asked, with the smallest change.
 - Always sign commits. If signing fails, stop and tell me.
 - My repos are in `~/code`. I use fish, so give me fish commands. Use bash in docs.
-{{- if eq .chezmoi.hostname "workbox" }}
-- AWS creds auto-refresh every 11h. On `ExpiredTokenException`, run `systemctl --user start aws-mfa.service` and retry; wait 30s between refreshes.
-{{- end }}

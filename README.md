@@ -86,10 +86,9 @@ tree mirrors `$HOME` exactly (`private_` prefixes just preserve `0700` perms).
 
 ## Agent working agreements
 
-Edit `home/dot_codex/AGENTS.md.tmpl` for Codex, Pi, and OpenCode. Chezmoi manages
+Edit `home/dot_codex/AGENTS.md` for Codex, Pi, and OpenCode. Chezmoi manages
 relative symlinks from Pi and OpenCode to `~/.codex/AGENTS.md`, so all three
-read the same file. Keep Claude separate in `home/dot_claude/CLAUDE.md.tmpl`.
-Lines for one machine go in a `.chezmoi.hostname` block.
+read the same file. Keep Claude separate in `home/dot_claude/CLAUDE.md`.
 App settings and other agent state stay local.
 
 Preview and apply only these files:
@@ -99,8 +98,9 @@ chezmoi diff ~/.codex/AGENTS.md ~/.claude/CLAUDE.md ~/.pi/agent/AGENTS.md ~/.con
 chezmoi apply ~/.codex/AGENTS.md ~/.claude/CLAUDE.md ~/.pi/agent/AGENTS.md ~/.config/opencode/AGENTS.md
 ```
 
-Review live changes before applying. `chezmoi re-add` skips templates, so copy
-any edits made to an installed file into its `.tmpl` source by hand.
+Review live changes before applying. To capture edits made to either installed
+file, use `chezmoi re-add ~/.codex/AGENTS.md ~/.claude/CLAUDE.md`, then review
+and commit the source diff.
 
 ## Packages
 
