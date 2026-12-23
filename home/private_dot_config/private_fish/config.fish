@@ -40,8 +40,8 @@ if status is-interactive
     abbr -a gd 'git diff'
 
     # claude
-    abbr -a cs 'claude --model claude-sonnet-5'
-    abbr -a co 'claude --model claude-opus-5-5'
+    abbr -a cs 'claude --model claude-sonnet-5-6'
+    abbr -a co 'claude --model claude-opus-5-6'
 
     # eza
     if command -q eza
