@@ -39,6 +39,9 @@ if status is-interactive
     abbr -a gc 'git commit -asm'
     abbr -a gd 'git diff'
 
+    # terraform
+    abbr -a tf terraform
+
     # claude
     abbr -a cs 'claude --model claude-sonnet-5-6'
     abbr -a co 'claude --model claude-opus-5-6'
